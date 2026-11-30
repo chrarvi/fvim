@@ -32,6 +32,10 @@
 (map! [n] :<leader>bf vim.lsp.buf.format)
 (map! [n] :<leader>bn :<cmd>enew<CR>)
 
+(map! [t] :<C-space> "<C-\\><C-n>")
+(map! [n] "<leader>,v" "<cmd>vert term<CR>")
+(map! [n] "<leader>,h" "<cmd>hor term<CR>")
+
 (fn get-relative-path-to-git-root []
   (let [uv vim.loop
         filepath (vim.fn.expand "%:p")
