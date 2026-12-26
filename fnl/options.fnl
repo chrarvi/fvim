@@ -19,7 +19,7 @@
 
 (set! showtabline 0)
 (set! laststatus 0)
-(set! conceallevel 1)
+(set! conceallevel 0)
 
 ;; mouse
 (set! mouse :a)
