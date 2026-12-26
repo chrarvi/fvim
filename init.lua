@@ -1,3 +1,8 @@
+-- Compatibility for older Neovim plugins
+if vim.tbl_islist == nil then
+    vim.tbl_islist = vim.islist
+end
+
 vim.pack.add({
 	"https://github.com/udayvir-singh/tangerine.nvim",
 	"https://github.com/udayvir-singh/hibiscus.nvim"
